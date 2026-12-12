@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Enhancing Sample Efficiency via Affordance-Based Exploration"
+title:  "Precise Throwing Control"
 date:   2024-04-23 00:00:00 +00:00
 image: /images/throwing.png
 categories: CMU

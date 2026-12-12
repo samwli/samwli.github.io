@@ -1,105 +1,283 @@
 ---
 ---
 
-//
-// IMPORTS
-//
+/* Colors: light by default, dark when the visitor's system asks for it */
+:root {
+  --bg: #ffffff;
+  --fg: #1d1d1f;
+  --muted: #5b5b63;
+  --link: #1772d0;
+  --link-hover: #e07b12;
+  --highlight: #fffbe6;
+  --highlight-edge: #f2e2a6;
+  --award: #c2410c;
+  --rule: #e6e6ea;
+  --teaser-bg: #ffffff;
+}
 
-//@import "reset";
-//@import "variables";
-// Syntax highlighting @import is at the bottom of this file
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16171a;
+    --fg: #e8e8ea;
+    --muted: #a3a3ad;
+    --link: #6cb0ff;
+    --link-hover: #ffb35c;
+    --highlight: #23221b;
+    --highlight-edge: #3d3a28;
+    --award: #fb923c;
+    --rule: #2c2d33;
+    --teaser-bg: #f4f4f5;
+  }
+}
 
-/**************/
-/* BASE RULES */
-/**************/
+/* Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
 a {
-  color: #1772d0;
+  color: var(--link);
   text-decoration: none;
 }
 
-a:focus,
-a:hover {
-  color: #f09228;
-  text-decoration: none;
+a:hover,
+a:focus-visible {
+  color: var(--link-hover);
 }
 
-body,
-td,
-th,
-tr,
-p,
-a {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-  font-display: auto;
+img {
+  max-width: 100%;
+  height: auto;
 }
 
-strong {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-  font-display: auto;
+p {
+  margin: 0 0 0.8em;
 }
 
-h2 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 22px;
-  font-display: auto;
-  font-weight: normal;
-  padding: 0px;
-  margin: 0px;
-  display:inline; 
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding-top: 40px;
+  padding-bottom: 48px;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
 }
 
-h3 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  font-display: auto;
-  padding: 0px;
-  margin: 0px;
-  display:inline; 
+/* Intro */
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 230px;
+  gap: 40px;
+  align-items: center;
+}
+
+.intro-text {
+  min-width: 0;
 }
 
 h1 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 32px;
-  font-weight: normal;
-  font-display: auto;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0 0 4px;
+}
+
+.role {
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.headshot {
+  width: 100%;
+  border-radius: 18px;
+  display: block;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  margin-top: 16px;
+}
+
+.links a + a::before {
+  content: "/";
+  color: var(--muted);
+  padding: 0 10px;
+}
+
+/* Research list */
+.research {
+  margin-top: 48px;
+}
+
+h2 {
+  font-size: 23px;
+  font-weight: 400;
+  margin: 0 0 4px;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 13.5px;
+  margin-bottom: 12px;
+}
+
+.paper {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  padding: 18px 16px;
+  margin: 0 -16px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+}
+
+.paper.highlight {
+  background: var(--highlight);
+  border-color: var(--highlight-edge);
+}
+
+.paper + .paper {
+  margin-top: 6px;
+}
+
+.teaser {
+  display: block;
+  background: var(--teaser-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.teaser img {
+  width: 100%;
+  max-height: 170px;
+  object-fit: contain;
+}
+
+.paper-text {
+  min-width: 0;
+}
+
+h3 {
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 4px;
+}
+
+h3 a {
+  color: var(--fg);
+}
+
+h3 a:hover,
+h3 a:focus-visible {
+  color: var(--link-hover);
+}
+
+.authors,
+.venue,
+.paper-links {
+  margin: 0;
+}
+
+.authors strong {
+  font-weight: 700;
+}
+
+.award {
+  color: var(--award);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-left: 4px;
+}
+
+.paper-links a + a::before {
+  content: "/";
+  color: var(--muted);
+  padding: 0 7px;
+}
+
+.summary {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.summary p {
+  margin: 0;
+}
+
+.footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 12.5px;
   text-align: center;
-  padding: 0px;
-  margin-block-start: 14px;
-  margin-block-end: 14px;
-  margin-left: 0px;
-  margin-right: 0px;
-
 }
 
-.one {
-  width: 160px;
-  height: 160px;
-  position: relative;
-}
+/* Phones */
+@media (max-width: 640px) {
+  .page {
+    padding-top: 28px;
+  }
 
-.two {
-  width: 160px;
-  height: 160px;
-  position: absolute;
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
-}
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
 
-.fade {
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
-}
+  .headshot {
+    order: -1;
+    width: 150px;
+    margin: 0 auto;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: 50% 20%;
+  }
 
-span.highlight {
-  background-color: #ffffd0;
-}
+  h1,
+  .role {
+    text-align: center;
+  }
 
-// Settled on moving the import of syntax highlighting to the bottom of the CSS
-// ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
-//@import "highlights";
-//@import "svg-icons";
+  .links {
+    justify-content: center;
+  }
+
+  .research {
+    margin-top: 36px;
+  }
+
+  .paper {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 16px 12px;
+    margin: 0 -12px;
+  }
+
+  .teaser img {
+    max-height: 220px;
+  }
+}

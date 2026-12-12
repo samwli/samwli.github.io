@@ -1,0 +1,15 @@
+---
+layout: post
+title:  "Rig3R: Rig-Aware Conditioning and Discovery for 3D Reconstruction"
+date:   2025-06-02 00:00:00 +00:00
+image: /images/Rig3R.jpg
+highlight: true
+categories: research
+author: "Samuel Li"
+authors: "<strong>Samuel Li</strong>*, Pujith Kachana*, Prajwal Chidananda, Saurabh Nair, Yasutaka Furukawa, Matthew Brown"
+venue: "NeurIPS (Spotlight)"
+arxiv: https://arxiv.org/abs/2506.02265
+blog: https://wayve.ai/thinking/rig3r/
+paper: https://doi.org/10.52202/085713-0815
+---
+Uses rig metadata when available and discovers rig structure when it isn't, improving multi-camera 3D reconstruction by 17–45% mAA.

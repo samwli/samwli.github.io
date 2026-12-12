@@ -8,6 +8,6 @@ author: "Samuel Li"
 authors: "Sarthak Bhagat, <strong>Samuel Li</strong>, Joseph Campbell, Yaqi Xie, Katia Sycara, Simon Stepputtis"
 venue: "RA-L"
 paper: /pdfs/NeSCA.pdf
-website: https://sarthak268.github.io/NeSCA/
+code: https://github.com/sarthak268/nesca-pytorch
 ---
-We develop a novel modification to the transformer architecture for short-context action anticipation, enabling human-robot collaboration in real-world experiments.
+Anticipates human actions from short observations so a robot can step in and help, shown in real-world experiments.

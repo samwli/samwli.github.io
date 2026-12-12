@@ -1,0 +1,14 @@
+---
+layout: post
+title:  "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time"
+date:   2026-12-10 12:00:00 +00:00
+image: /images/Aion.jpg
+highlight: true
+categories: research
+author: "Samuel Li"
+authors: "<strong>Samuel Li</strong>, Jiezhi Yang, Pujith Kachana, Zhengqing Wang, Saurabh Nair, Prajwal Chidananda, Yasutaka Furukawa, Matthew Brown"
+venue: "arXiv preprint"
+arxiv: https://arxiv.org/abs/2612.15409
+website: https://aion-4d.github.io/
+---
+Locates any point at any time, between or beyond the input frames, with state-of-the-art 3D tracking, depth, and pose.

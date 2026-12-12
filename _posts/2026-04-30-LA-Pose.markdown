@@ -1,0 +1,15 @@
+---
+layout: post
+title:  "LA-Pose: Latent Action Pretraining Meets Pose Estimation"
+date:   2026-04-30 00:00:00 +00:00
+image: /images/LA-Pose.jpg
+categories: research
+author: "Samuel Li"
+authors: "Zhengqing Wang*, Saurabh Nair*, Prajwal Chidananda*, Pujith Kachana, <strong>Samuel Li</strong>, Matthew Brown, Yasutaka Furukawa"
+venue: "CVPR"
+arxiv: https://arxiv.org/abs/2604.27448
+website: https://la-pose.github.io/
+blog: https://wayve.ai/thinking/la-pose/
+paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wang_LA-Pose_Latent_Action_Pretraining_Meets_Pose_Estimation_CVPR_2026_paper.html
+---
+Turns latent actions learned from unlabeled driving video into accurate, generalizable camera pose estimation.

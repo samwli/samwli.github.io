@@ -1,0 +1,13 @@
+---
+layout: post
+title:  "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models"
+date:   2026-12-10 06:00:00 +00:00
+image: /images/LAM.jpg
+categories: research
+author: "Samuel Li"
+authors: "Zhengqing Wang, <strong>Samuel Li</strong>, Pujith Kachana, Jiahui Huang, Fuyang Zhang, Jiezhi Yang, Daniel Rebain, Prajwal Chidananda, Saurabh Nair, Matthew Brown, Yasutaka Furukawa"
+venue: "arXiv preprint"
+arxiv: https://arxiv.org/abs/2612.15965
+website: https://latent-attention.github.io/
+---
+Learns how every pixel moves from 25,000 hours of unlabeled video, giving state-of-the-art self-supervised features for geometry and motion.
