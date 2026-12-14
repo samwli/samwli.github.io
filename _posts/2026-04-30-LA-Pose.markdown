@@ -3,6 +3,7 @@ layout: post
 title:  "LA-Pose: Latent Action Pretraining Meets Pose Estimation"
 date:   2026-04-30 00:00:00 +00:00
 image: /images/LA-Pose.jpg
+teaser_video: /videos/LA-Pose.mp4
 categories: research
 author: "Samuel Li"
 authors: "Zhengqing Wang*, Saurabh Nair*, Prajwal Chidananda*, Pujith Kachana, <strong>Samuel Li</strong>, Matthew Brown, Yasutaka Furukawa"

@@ -3,6 +3,7 @@ layout: post
 title:  "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models"
 date:   2026-12-10 06:00:00 +00:00
 image: /images/LAM.jpg
+teaser_video: /videos/LAM.mp4
 categories: research
 author: "Samuel Li"
 authors: "Zhengqing Wang, <strong>Samuel Li</strong>, Pujith Kachana, Jiahui Huang, Fuyang Zhang, Jiezhi Yang, Daniel Rebain, Prajwal Chidananda, Saurabh Nair, Matthew Brown, Yasutaka Furukawa"

@@ -13,10 +13,10 @@
     gtag('config', 'G-E00L9PT3V9');
   </script>
   <title>{{ site.name }} | Research Scientist at Wayve</title>
-  <meta name="description" content="Samuel Li is a Research Scientist at Wayve Labs, leading work on geometry foundation models for spatial intelligence, robotics, and embodied AI: 3D and 4D reconstruction, tracking, depth, and camera pose.">
+  <meta name="description" content="Samuel Li is a Research Scientist at Wayve Labs working on spatial intelligence and embodied AI, helping robots understand the dynamic 3D world. Work spans 3D and 4D reconstruction, tracking, depth, camera pose, and self-supervised learning.">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Samuel Li | Research Scientist at Wayve">
-  <meta property="og:description" content="Research Scientist at Wayve Labs. Spatial intelligence and embodied AI: geometry foundation models that help robots understand the dynamic 3D world.">
+  <meta property="og:description" content="Research Scientist at Wayve Labs working on spatial intelligence and embodied AI, helping robots understand the dynamic 3D world around them.">
   <meta property="og:url" content="https://samwli.github.io/">
   <meta property="og:image" content="https://samwli.github.io/images/headshot.jpg">
   <script type="application/ld+json">
@@ -73,7 +73,10 @@
       {% for post in site.posts %}{% if post.categories contains 'research' %}
       {% if post.website %}{% assign main = post.website %}{% elsif post.arxiv %}{% assign main = post.arxiv %}{% else %}{% assign main = post.paper %}{% endif %}
       <article class="paper{% if post.highlight %} highlight{% endif %}">
-        <a class="teaser" href="{{ main }}" tabindex="-1" aria-hidden="true"><img src="{{ site.baseurl }}/tn{{ post.image }}" alt="" loading="lazy"></a>
+        {% if post.teaser_video %}<div class="teaser-wrap">
+          <a class="teaser" href="{{ main }}" tabindex="-1" aria-hidden="true"><video class="teaser-video" muted loop playsinline preload="none" poster="{{ site.baseurl }}/tn{{ post.image }}" src="{{ site.baseurl }}/tn{{ post.teaser_video }}"></video></a>
+          <button class="teaser-toggle" type="button" aria-label="Pause video" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="i-play" d="M5 3l8 5-8 5z"/></svg></button>
+        </div>{% else %}<a class="teaser" href="{{ main }}" tabindex="-1" aria-hidden="true"><img src="{{ site.baseurl }}/tn{{ post.image }}" alt="" loading="lazy"></a>{% endif %}
         <div class="paper-text">
           <h3><a href="{{ main }}">{{ post.title }}</a></h3>
           <p class="authors">{{ post.authors }}</p>
@@ -89,6 +92,30 @@
       Design adapted from <a href="https://jonbarron.info">Jon Barron</a>'s website via <a href="https://github.com/leonidk/leonidk.github.io">Leonid Keselman</a>'s Jekyll fork.
     </footer>
   </main>
+  <script>
+    (function () {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.querySelectorAll('.teaser-wrap').forEach(function (wrap) {
+        var v = wrap.querySelector('video'), b = wrap.querySelector('.teaser-toggle');
+        var userPaused = reduce, visible = false;
+        function sync() {
+          var on = !v.paused;
+          wrap.classList.toggle('is-paused', !on);
+          b.setAttribute('aria-label', on ? 'Pause video' : 'Play video');
+        }
+        function update() {
+          if (visible && !userPaused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else v.pause();
+        }
+        b.hidden = false;
+        b.addEventListener('click', function () { userPaused = !userPaused; if (!userPaused) visible = true; update(); });
+        v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (es) { visible = es[0].isIntersecting; update(); }, { rootMargin: '200px 0px' }).observe(wrap);
+        } else { visible = true; update(); }
+      });
+    })();
+  </script>
 </body>
 
 </html>

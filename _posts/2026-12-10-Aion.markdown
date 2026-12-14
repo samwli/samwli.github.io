@@ -3,6 +3,7 @@ layout: post
 title:  "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time"
 date:   2026-12-10 12:00:00 +00:00
 image: /images/Aion.jpg
+teaser_video: /videos/Aion.mp4
 highlight: true
 categories: research
 author: "Samuel Li"

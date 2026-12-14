@@ -3,6 +3,7 @@ layout: post
 title:  "Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry"
 date:   2026-12-08 00:00:00 +00:00
 image: /images/Dash3R.jpg
+teaser_video: /videos/Dash3R.mp4
 categories: research
 author: "Samuel Li"
 authors: "Pujith Kachana, <strong>Samuel Li</strong>, Juan Jose Tarrio, Zhengqing Wang, Flavian Pegado, Jiezhi Yang, Thomas Kollar, Prajwal Chidananda, Saurabh Nair, Yasutaka Furukawa, Matthew Brown"
