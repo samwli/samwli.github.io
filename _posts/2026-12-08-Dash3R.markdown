@@ -9,4 +9,4 @@ authors: "Pujith Kachana, <strong>Samuel Li</strong>, Juan Jose Tarrio, Zhengqin
 venue: "Preprint, paper coming soon"
 website: https://dash3r-vo.github.io/
 ---
-Metric visual odometry for in-the-wild dashcam video, plus a benchmark for footage with no ground truth.
+Metric visual odometry learned from millions of unlabeled dashcam clips, with a ground-truth-free benchmark for in-the-wild video.
