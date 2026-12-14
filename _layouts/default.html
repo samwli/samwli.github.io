@@ -74,7 +74,7 @@
       {% if post.website %}{% assign main = post.website %}{% elsif post.arxiv %}{% assign main = post.arxiv %}{% else %}{% assign main = post.paper %}{% endif %}
       <article class="paper{% if post.highlight %} highlight{% endif %}">
         {% if post.teaser_video %}<div class="teaser-wrap">
-          <a class="teaser" href="{{ main }}" tabindex="-1" aria-hidden="true"><video class="teaser-video" muted loop playsinline preload="none" poster="{{ site.baseurl }}/tn{{ post.image }}" src="{{ site.baseurl }}/tn{{ post.teaser_video }}"></video></a>
+          <a class="teaser" href="{{ main }}" tabindex="-1" aria-hidden="true"><video class="teaser-video" muted loop playsinline preload="none" poster="{{ site.baseurl }}/tn{{ post.teaser_video | replace: '.mp4', '.jpg' }}" src="{{ site.baseurl }}/tn{{ post.teaser_video }}"></video></a>
           <button class="teaser-toggle" type="button" aria-label="Pause video" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="i-play" d="M5 3l8 5-8 5z"/></svg></button>
         </div>{% else %}<a class="teaser" href="{{ main }}" tabindex="-1" aria-hidden="true"><img src="{{ site.baseurl }}/tn{{ post.image }}" alt="" loading="lazy"></a>{% endif %}
         <div class="paper-text">
