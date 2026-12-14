@@ -10,4 +10,4 @@ venue: "Environmental Research Letters"
 paper: https://iopscience.iop.org/article/10.1088/1748-9326/acd072
 code: https://github.com/samwli/EnergyPrediction
 ---
-Predicts UK winter energy demand two months ahead from surface climate information.
+Predicts winter energy demand two months ahead from surface climate information.
