@@ -7,7 +7,8 @@ teaser_video: /videos/Dash3R.mp4
 categories: research
 author: "Samuel Li"
 authors: "Pujith Kachana, <strong>Samuel Li</strong>, Juan Jose Tarrio, Zhengqing Wang, Flavian Pegado, Jiezhi Yang, Thomas Kollar, Prajwal Chidananda, Saurabh Nair, Yasutaka Furukawa, Matthew Brown"
-venue: "Preprint"
+venue: "arXiv preprint"
 website: https://dash3r-vo.github.io/
+arxiv: https://arxiv.org/abs/2612.18840
 ---
 Metric visual odometry learned from millions of unlabeled dashcam clips, with a ground-truth-free benchmark for in-the-wild video.
